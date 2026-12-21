@@ -52,25 +52,25 @@ The global marketplace & embedded payment infrastructure sector is valued at **$
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (Juspay)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   **Open-source payments switch & orchestration engine** (Apache 2.0, Rust)—connects to 50+ payment processors, supports smart routing, unified checkout, payouts, and multi-processor failover for marketplaces and platforms. **Best for**: platforms wanting vendor-agnostic payment orchestration and reduced processing costs.
 
-- **[Medusa](https://github.com/medusajs/medusa)** [![GitHub stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
+- **[Medusa](https://github.com/medusajs/medusa)** [![GitHub_Stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
   **Open-source headless commerce platform** (MIT, TypeScript/Node.js)—modular architecture supporting multi-vendor marketplace plugins, order splitting, Stripe Connect payouts, and custom payment providers. **Best for**: TypeScript/Node.js teams building customizable multi-vendor marketplaces.
 
-- **[Bagisto](https://github.com/bagisto/bagisto)** [![GitHub stars](https://img.shields.io/github/stars/bagisto/bagisto?style=social&color=white)](https://github.com/bagisto/bagisto/stargazers)  
+- **[Bagisto](https://github.com/bagisto/bagisto)** [![GitHub_Stars](https://img.shields.io/github/stars/bagisto/bagisto?style=social&color=white)](https://github.com/bagisto/bagisto/stargazers)  
   **Open-source Laravel eCommerce & multi-vendor marketplace platform** (MIT, PHP)—supports seller onboarding, commission management, split payments, and multiple payment gateways. **Best for**: PHP/Laravel teams building full-featured multi-vendor marketplaces.
 
-- **[Spree Commerce Enterprise](https://github.com/spree/spree)** [![GitHub stars](https://img.shields.io/github/stars/spree/spree?style=social&color=white)](https://github.com/spree/spree/stargazers)  
+- **[Spree Commerce Enterprise](https://github.com/spree/spree)** [![GitHub_Stars](https://img.shields.io/github/stars/spree/spree?style=social&color=white)](https://github.com/spree/spree/stargazers)  
   **API-first open-source eCommerce platform** (BSD-3-Clause core)—**Enterprise Edition adds Multi-vendor Marketplace** with **automated vendor onboarding (Shopify, WooCommerce, CSV), product and order sync, split payments, and vendor payouts via Stripe Connect** . **Core marketplace primitives**: `SellerTransfer` and `SellerPayout` models with provider-agnostic execution (`system` no-op for manual recording, `stripe_connect` for live transfers) [citation:11]. **Best for**: platforms wanting a full eCommerce foundation with marketplace split payments and Stripe Connect payouts.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   **Open-source subscription billing & payment platform** (Apache 2.0, Java)—supports multi-tenant accounts, usage-based billing, invoicing, and extensible payment gateway plugins for marketplaces. **Best for**: platforms needing enterprise-grade recurring billing and payment routing.
 
-- **[Zoneless](https://github.com/zonelessdev/zoneless)** [![GitHub stars](https://img.shields.io/github/stars/zonelessdev/zoneless?style=social&color=white)](https://github.com/zonelessdev/zoneless/stargazers)  
+- **[Zoneless](https://github.com/zonelessdev/zoneless)** [![GitHub_Stars](https://img.shields.io/github/stars/zonelessdev/zoneless?style=social&color=white)](https://github.com/zonelessdev/zoneless/stargazers)  
   **Open-source Stripe alternative for stablecoins** (Apache 2.0, SDKs MIT)—**marketplace accounts, seller onboarding, identity verification, and payouts in USDC** [citation:2]. **Stripe-compatible API**: Checkout Sessions, Payment Links, Customers, Products, Subscriptions, Accounts, Transfers, and Payouts [citation:2]. **Production-proven**: built for PromptBase (500,000+ users) [citation:2]. **Critical caveat**: **settles in USDC, not cards** [citation:13]. **Best for**: marketplaces wanting self-hosted stablecoin seller payouts with Stripe-familiar APIs and built-in KYC.
 
-- **[Mobazha](https://github.com/mobazha/mobazha)** [![GitHub stars](https://img.shields.io/github/stars/mobazha/mobazha?style=social&color=white)](https://github.com/mobazha/mobazha/stargazers)  
+- **[Mobazha](https://github.com/mobazha/mobazha)** [![GitHub_Stars](https://img.shields.io/github/stars/mobazha/mobazha?style=social&color=white)](https://github.com/mobazha/mobazha/stargazers)  
   **Open-source peer-to-peer commerce platform** (MPL 2.0)—**storefronts, marketplaces, orders, and crypto payments** [citation:12]. **Multi-chain payments**: UTXO chains (Bitcoin, Bitcoin Cash, Litecoin, Zcash) and EVM networks including BNB Smart Chain with BEP-20 stablecoins (USDT, USDC) [citation:1]. **Escrow**: canonical Safe v1.4.1 multisig contracts—each order gets a dedicated 2-of-3 Safe (buyer, seller, moderator) [citation:1]. **Best for**: teams wanting self-sovereign marketplace commerce with crypto escrow.
 
 ### 📦 Other Open-Source Packages (PyPI / Boilerplates)
